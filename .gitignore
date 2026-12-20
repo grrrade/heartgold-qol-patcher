@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.nds
+*.sav
+*.dsv
+*.ml?
+*.state*
+*.zip
+*.7z
+*.rar
+*.xdelta*
+*.bps
+*.ips
