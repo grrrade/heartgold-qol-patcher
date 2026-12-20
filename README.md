@@ -1,6 +1,10 @@
-# HeartGold QoL Patcher
+# Pokémon HeartGold QoL Patcher
 
-Gera localmente uma cópia de Pokémon HeartGold USA com EXP compartilhada, evoluções sem troca e os ícones originais de **Físico**, **Especial** e **Status** na tela **Lutar**. O idioma original é inglês. A opção PT-BR importa a tradução de Zambrakas / PTP a partir de um arquivo fornecido por você.
+Gera localmente uma cópia de **Pokémon HeartGold USA** para Nintendo DS com **EXP All** (Exp. Share para a equipe), **evoluções por nível sem troca** e os ícones originais de **Físico**, **Especial** e **Status** na tela **Lutar**. O idioma padrão é inglês. A opção PT-BR importa a tradução de Zambrakas / PTP a partir de um arquivo fornecido por você.
+
+## English overview
+
+This offline Pokémon HeartGold USA patcher adds **party-wide EXP Share**, **level-up alternatives for trade evolutions**, and the original **Physical, Special and Status move category icons** to the battle move selection menu. Bring your own clean USA ROM. The game remains in English by default. Use `--pt-br` with the original PTP translation ZIP for Brazilian Portuguese.
 
 ## Como usar
 
